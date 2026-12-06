@@ -26,7 +26,8 @@ class Thanh_Truc_Thai:
 ### 🛠 Currently Working
 
 <p>
-  <img src="https://skillicons.dev/icons?i=kotlin,androidstudio,react,ts,fastapi,python,docker&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=kotlin,androidstudio,react,ts,python,docker&theme=dark" />
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
 </p>
 
 ### 🍉 Tech Stack
@@ -37,17 +38,24 @@ class Thanh_Truc_Thai:
   <img src="https://skillicons.dev/icons?i=kotlin,python,cpp,ts,js&theme=dark" />
 </p>
 
-**Frontend & Mobile Development**
+**Frontend Development**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=react,vite,tailwind,html,css,androidstudio&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=react,vite,tailwind,html,css&theme=dark" />
+</p>
+
+**Mobile Development**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=androidstudio,kotlin&theme=dark" />
   <img src="https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white" />
 </p>
 
 **Backend & Database**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=fastapi,docker&theme=dark" />
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
+  <img src="https://skillicons.dev/icons?i=docker&theme=dark" />
   <img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" />
   <img src="https://img.shields.io/badge/REST%20API-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
 </p>
@@ -64,12 +72,23 @@ class Thanh_Truc_Thai:
   <img src="https://img.shields.io/badge/SSMS-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" />
   <img src="https://img.shields.io/badge/ADB-3DDC84?style=for-the-badge&logo=android&logoColor=white" />
   <img src="https://img.shields.io/badge/uv-DE5FE9?style=for-the-badge&logo=astral&logoColor=white" />
+  <img src="https://img.shields.io/badge/Swagger%20UI-85EA2D?style=for-the-badge&logo=swagger&logoColor=black" />
 </p>
+
+### 🚀 Featured Projects
+
+- 🏛️ **Smart Heritage** – iBeacon-based Smart Tourism System.
+- 💊 **MMRA** – Medication Management and Reminder Assistant.
+- 🗄️ **Hequantri_CSDL** – Database Management System using FastAPI, SQL Server and Docker.
+- 🔄 **Consistent Hashing** – Exploring distributed systems and consistent hashing algorithms.
+- 📱 **Android Projects** – Mobile applications developed with Kotlin and Jetpack Compose.
 
 ### 📊 Contribution Graph
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=tructt2719-tech&theme=github-compact" width="100%" alt="Contribution Graph" />
+  <a href="https://github.com/thanhtructhai">
+    <img src="https://github-readme-activity-graph.vercel.app/graph?username=thanhtructhai&theme=github-compact&hide_border=true" width="100%" alt="Thanh Truc's GitHub Contribution Graph" />
+  </a>
 </p>
 
 ---
