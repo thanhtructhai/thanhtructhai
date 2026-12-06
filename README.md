@@ -1,4 +1,4 @@
-<div align="center">
+ <div align="center">
   <a href="https://git.io/typing-svg">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=2196F3&center=true&vCenter=true&width=750&lines=%F0%9F%91%8B+Hi+my+name+is+Thanh+Truc%2C+I'm+an+IT+Student;Aspiring+Software+Engineer+%26+Future+Educator" alt="Typing SVG" />
   </a>
@@ -21,3 +21,59 @@ class Thanh_Truc_Thai:
         self.dayOfBirth = "13/09/2006"
         self.goal = ["Software Engineer", "IT Lecturer"]
         self.hobbies = ["Coding", "Reading", "Teaching", "Music"]
+```
+
+### 🛠 Currently Working
+
+<p>
+  <img src="https://skillicons.dev/icons?i=kotlin,androidstudio,react,ts,fastapi,python,docker&theme=dark" />
+</p>
+
+### 🍉 Tech Stack
+
+**Programming Languages**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=kotlin,python,cpp,ts,js&theme=dark" />
+</p>
+
+**Frontend & Mobile Development**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=react,vite,tailwind,html,css,androidstudio&theme=dark" />
+  <img src="https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white" />
+</p>
+
+**Backend & Database**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=fastapi,docker&theme=dark" />
+  <img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" />
+  <img src="https://img.shields.io/badge/REST%20API-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
+</p>
+
+### 🔨 Tools I Use
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,androidstudio,vscode,visualstudio,powershell,bun,figma&theme=dark" />
+</p>
+
+**Other Tools**
+
+<p>
+  <img src="https://img.shields.io/badge/SSMS-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" />
+  <img src="https://img.shields.io/badge/ADB-3DDC84?style=for-the-badge&logo=android&logoColor=white" />
+  <img src="https://img.shields.io/badge/uv-DE5FE9?style=for-the-badge&logo=astral&logoColor=white" />
+</p>
+
+### 📊 Contribution Graph
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=tructt2719-tech&theme=github-compact" width="100%" alt="Contribution Graph" />
+</p>
+
+---
+
+<p align="center">
+  ⭐ Thanks for visiting my profile!
+</p>
