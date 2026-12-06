@@ -77,10 +77,10 @@ class Thanh_Truc_Thai:
 
 ### 🚀 Featured Projects
 
-- 🏛️ **Smart Heritage** – iBeacon-based Smart Tourism System.
-- 💊 **MMRA** – Medication Management and Reminder Assistant.
-- 🗄️ **Hequantri_CSDL** – Database Management System using FastAPI, SQL Server and Docker.
-- 🔄 **Consistent Hashing** – Exploring distributed systems and consistent hashing algorithms.
+- 💊 **[MMRA](https://github.com/ntrang06/MMRA-Ung-Dung-Ho-Tro-Nhac-Nho-Uong-thuoc)** – Medication Management and Reminder Assistant. *(Team Project & Contributions)*
+- 🏛️ **[Hequantri_CSDL](https://github.com/Hoangisme-ut/Hequantri_CSDL)** – iBeacon-based Smart Tourism System, database Management System using FastAPI, SQL Server and Docker. *(Team Project & Contributions)*
+- 🔄 **[Consistent Hashing](https://github.com/thanhtructhai/Consistent-Hashing)** – Exploring distributed systems and consistent hashing algorithms.
+- 🌐 **[TCP/IP Collaborative Chat System](https://github.com/thanhtructhai/TCPIP-Collaborative-Chat-System_1)** – Multi-room collaborative chat system using TCP/IP.
 - 📱 **Android Projects** – Mobile applications developed with Kotlin and Jetpack Compose.
 
 ### 📊 Contribution Graph
